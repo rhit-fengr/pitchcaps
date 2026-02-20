@@ -1,0 +1,15 @@
+{
+  "name": "@pitchcaps/asr-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PitchCaps ASR WebSocket service using faster-whisper",
+  "main": "src/server.py",
+  "type": "module",
+  "scripts": {
+    "start": "python -m src.server",
+    "dev": "python -m src.server"
+  },
+  "keywords": ["asr", "speech-recognition", "whisper", "websocket"],
+  "author": "",
+  "license": "MIT"
+}

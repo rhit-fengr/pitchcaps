@@ -1,0 +1,4 @@
+# PitchCaps ASR Service Requirements
+
+faster-whisper>=0.10.0
+websockets>=12.0
